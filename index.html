@@ -1,0 +1,5 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Casa Farofa - Gastos</title></head><body style="font-family:Arial,sans-serif;padding:24px;color:#555">Carregando...<script>
+var EXEC = 'https://script.google.com/macros/s/AKfycbyN_vXhUABylEUJQirHR4wLWDNbgrucCC77lrg0m7ryZe6ifNSQi_H2XCvINunoSy--NQ/exec';
+function abrir(h) { document.open(); document.write(h); document.close(); var m = document.createElement('meta'); m.name = 'viewport'; m.content = 'width=device-width, initial-scale=1'; document.head.appendChild(m); document.title = 'Casa Farofa - Gastos'; }
+fetch(EXEC).then(function (r) { return r.json(); }).then(function (j) { abrir(j.html); }).catch(function () { document.body.textContent = 'Sem conexao. Recarregue a pagina.'; });
+</script></body></html>
